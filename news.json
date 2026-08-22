@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1",
+    "title": "GTA 6 Latest Update",
+    "description": "Welcome to the new GTA 6 Companion live news system.",
+    "imageUrl": "https://your-image-url.com/image.jpg",
+    "publishedAt": "2026-08-22T10:00:00Z",
+    "breaking": true
+  },
+  {
+    "id": "2",
+    "title": "August 27 Event Coming",
+    "description": "Stay tuned for major GTA 6 updates and announcements.",
+    "imageUrl": "",
+    "publishedAt": "2026-08-22T09:00:00Z",
+    "breaking": false
+  }
+]
