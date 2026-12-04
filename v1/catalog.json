@@ -1,0 +1,317 @@
+{
+  "schemaVersion": 1,
+  "version": "2026.12.04.1",
+  "updatedAt": "2026-12-04T12:00:00Z",
+  "announcement": "Your briefing, your crew, your next session. Content updates online; your progress stays on this device.",
+  "news": [
+    {
+      "id": "welcome-briefing",
+      "title": "Your companion briefing is live",
+      "category": "App update",
+      "publishedAt": "2026-12-04T12:00:00Z",
+      "summary": "News, tips, quiz questions and planning templates now arrive from our GitHub content library.",
+      "body": "Welcome to the companion briefing. Browse curated news and practical tips, test your knowledge, and prepare a crew plan. Pull to refresh for published content changes. Personal plans and companion coins are stored on your device, not in a cloud account.",
+      "source": "AG Develops editorial",
+      "sourceUrl": "https://github.com/akhileshgulia72-dotcom/gta6-companion-data"
+    },
+    {
+      "id": "official-news",
+      "title": "Keep official announcements in your news loop",
+      "category": "Editorial",
+      "publishedAt": "2026-12-04T11:00:00Z",
+      "summary": "A direct route to Rockstar's official GTA VI page and Newswire.",
+      "body": "For release details, trailers and official announcements, check Rockstar Games directly. This app is an unofficial fan companion. Our editorial planning templates do not claim to describe confirmed GTA VI heists, payouts or game mechanics.",
+      "source": "Official source directory",
+      "sourceUrl": "https://www.rockstargames.com/VI"
+    }
+  ],
+  "tips": [
+    {
+      "id": "crew-roles",
+      "title": "Agree on crew roles before you start",
+      "category": "Crew planning",
+      "body": "Assign one clear responsibility to each player. Record the crew names and roles in your plan, then share the briefing before your session."
+    },
+    {
+      "id": "payout-budget",
+      "title": "Budget the costs first",
+      "category": "Money planning",
+      "body": "Enter your expected payout and shared costs before dividing the remainder. Treat estimates as your own inputs, not guaranteed in-game earnings."
+    },
+    {
+      "id": "session-check",
+      "title": "Run a quick session check",
+      "category": "Preparation",
+      "body": "Confirm your platform, connection, available play time and voice-chat settings. A short preparation checklist keeps the group aligned."
+    },
+    {
+      "id": "break-plan",
+      "title": "Make room for a break",
+      "category": "Wellbeing",
+      "body": "Use the session timer to plan a stopping point. It restores remaining time when you return to the app; it does not sound a background alarm."
+    },
+    {
+      "id": "save-brief",
+      "title": "Save and share the briefing",
+      "category": "Crew planning",
+      "body": "Keep your plan's notes concise: the goal, player responsibilities and what remains to prepare. Use Share briefing to send a text copy through your device's share sheet."
+    },
+    {
+      "id": "account-safety",
+      "title": "Protect your game account",
+      "category": "Account safety",
+      "body": "Keep passwords and recovery codes private. Never put account credentials in a crew briefing. This companion does not need your game account login."
+    }
+  ],
+  "guides": [
+    {
+      "id": "first-briefing",
+      "title": "Build your first crew briefing",
+      "category": "Online guides",
+      "body": "Open Heist planner and choose an editorial template. Add crew names, assign roles, and check off preparation steps. Enter your own payout estimates, save the plan, then share a text briefing with your crew. These are customizable session plans, not confirmed GTA VI mission instructions."
+    },
+    {
+      "id": "smart-budget",
+      "title": "Plan a virtual purchase target",
+      "category": "Money guides",
+      "body": "Set a specific target and record it in Player toolkit. Use your own current game balance and expected costs. Companion coins are a separate local reward system and cannot be transferred to any game."
+    },
+    {
+      "id": "comfortable-session",
+      "title": "Create a comfortable gaming session",
+      "category": "Tips & tricks",
+      "body": "Choose a suitable session duration, check your accessibility settings and leave time for breaks. Use the toolkit timer and crew notes to agree on a natural stopping point."
+    },
+    {
+      "id": "garage-concepts",
+      "title": "Explore the original concept garage",
+      "category": "Vehicles",
+      "body": "The garage contains original fictional design concepts for this companion. They are not confirmed GTA VI vehicles and have no official performance statistics."
+    }
+  ],
+  "heists": [
+    {
+      "id": "stealth-briefing",
+      "title": "Stealth crew briefing",
+      "description": "A flexible preparation board for a focused co-op session.",
+      "label": "Custom game-session template",
+      "crewSize": 2,
+      "roles": [
+        "Coordinator",
+        "Support",
+        "Driver",
+        "Lookout"
+      ],
+      "steps": [
+        {
+          "id": "goal",
+          "title": "Agree on the session objective"
+        },
+        {
+          "id": "crew",
+          "title": "Assign every crew member a role"
+        },
+        {
+          "id": "setup",
+          "title": "Check game settings and voice chat"
+        },
+        {
+          "id": "budget",
+          "title": "Review your own budget estimates"
+        },
+        {
+          "id": "brief",
+          "title": "Share the final crew briefing"
+        }
+      ]
+    },
+    {
+      "id": "four-player",
+      "title": "Four-player operation",
+      "description": "Get a full squad organized before you play.",
+      "label": "Custom game-session template",
+      "crewSize": 4,
+      "roles": [
+        "Leader",
+        "Navigator",
+        "Driver",
+        "Support"
+      ],
+      "steps": [
+        {
+          "id": "availability",
+          "title": "Confirm all four players are available"
+        },
+        {
+          "id": "roles",
+          "title": "Agree on responsibilities"
+        },
+        {
+          "id": "settings",
+          "title": "Confirm platform and session settings"
+        },
+        {
+          "id": "cuts",
+          "title": "Agree on estimated payout cuts"
+        },
+        {
+          "id": "review",
+          "title": "Review the plan together"
+        }
+      ]
+    },
+    {
+      "id": "solo-prep",
+      "title": "Solo preparation run",
+      "description": "A personal checklist for your next gaming session.",
+      "label": "Custom game-session template",
+      "crewSize": 1,
+      "roles": [
+        "Solo player",
+        "Coordinator",
+        "Driver",
+        "Support"
+      ],
+      "steps": [
+        {
+          "id": "target",
+          "title": "Choose one achievable session goal"
+        },
+        {
+          "id": "time",
+          "title": "Set a session time limit"
+        },
+        {
+          "id": "resources",
+          "title": "Check your own available resources"
+        },
+        {
+          "id": "notes",
+          "title": "Record what to try next time"
+        }
+      ]
+    }
+  ],
+  "vehicles": [
+    "Nightfall GT",
+    "Solstice Coupe",
+    "Neon Runner",
+    "Coastal Classic",
+    "Dune Sentinel",
+    "Midnight Cruiser"
+  ],
+  "quiz": {
+    "id": "companion-knowledge-v1",
+    "questions": [
+      {
+        "id": "coins",
+        "question": "What do companion coins represent?",
+        "options": [
+          "Real cash",
+          "Local virtual app rewards",
+          "Official game currency",
+          "Transferable credits"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Companion coins are local virtual rewards. They have no cash value and do not transfer into a game."
+      },
+      {
+        "id": "source",
+        "question": "Where should you verify official game announcements?",
+        "options": [
+          "Unverified reposts",
+          "A random comment",
+          "Rockstar's official channels",
+          "A crew estimate"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Use official Rockstar channels to verify game announcements."
+      },
+      {
+        "id": "budget",
+        "question": "What should be deducted before splitting an estimated payout?",
+        "options": [
+          "Shared costs",
+          "Crew names",
+          "Checklist steps",
+          "Timer minutes"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Deduct shared costs, then split the remaining amount."
+      },
+      {
+        "id": "privacy",
+        "question": "Which detail belongs in a crew briefing?",
+        "options": [
+          "Your password",
+          "Recovery codes",
+          "A private login token",
+          "Your agreed role"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Share planning responsibilities, never passwords, tokens or recovery codes."
+      },
+      {
+        "id": "break",
+        "question": "Which habit supports a comfortable session?",
+        "options": [
+          "Skipping every break",
+          "Planning regular breaks",
+          "Sharing passwords",
+          "Ignoring accessibility settings"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Regular breaks and suitable settings support comfortable play."
+      }
+    ]
+  },
+  "poll": {
+    "id": "next-session-v1",
+    "question": "What is your next session style?",
+    "options": [
+      "Solo exploration",
+      "Two-player co-op",
+      "Full crew session",
+      "Relaxed driving"
+    ]
+  },
+  "rewards": {
+    "tasks": [
+      20,
+      150,
+      50,
+      25,
+      30,
+      100
+    ],
+    "checkins": [
+      20,
+      30,
+      40,
+      50,
+      75,
+      100,
+      500
+    ],
+    "spinCoins": [
+      10,
+      25,
+      50,
+      100,
+      250,
+      500,
+      1000,
+      0
+    ],
+    "spinWeights": [
+      30,
+      25,
+      20,
+      12,
+      7,
+      4,
+      1,
+      1
+    ]
+  }
+}
